@@ -1,0 +1,20 @@
+{
+  "name": "strands_hubspot",
+  "package": "strands-hubspot",
+  "version": "1.0.0",
+  "title": "مكتبة strands_hubspot للغة APL",
+  "description": "مكتبة strands_hubspot للغة APL. كلمات عربية للغة APL تلف حزمة strands_hubspot.",
+  "entry": "strands_hubspot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "strands-hubspot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "strands_hubspot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-strands_hubspot"
+}
