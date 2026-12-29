@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة strands_hubspot للغة APL
 
 مكتبة strands_hubspot للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `strands_hubspot`.
